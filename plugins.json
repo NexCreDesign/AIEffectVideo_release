@@ -4,16 +4,16 @@
       "id": "evgen-py",
       "name": "AI Effect Video engine (PyTorch)",
       "summary": {
-        "ko": "공식 구현(PyTorch) 그대로 동작합니다. NVIDIA GPU(VRAM 8GB 이상 권장, 드라이버 580 이상)가 필요합니다. 처음 설치할 때 약 2.2GB를 받고 디스크 약 3.6GB를 씁니다. 패키지 목록이 같은 업데이트는 다시 받지 않습니다.",
-        "en": "Runs the official PyTorch implementation. Needs an NVIDIA GPU (8 GB VRAM or more recommended, driver 580 or later). The first setup downloads about 2.2 GB and uses about 3.6 GB of disk; updates with the same packages download nothing more."
+        "ko": "공식 구현(PyTorch) 그대로 동작합니다. NVIDIA GPU(VRAM 8GB 이상 권장, 드라이버 580 이상)가 필요합니다. 처음 설치할 때 약 2.2GB를 받고 디스크 약 3.6GB를 씁니다. 패키지 목록이 같은 업데이트는 다시 받지 않습니다. AMD Radeon(RX 6000 이후, Ryzen AI 포함)은 실험적으로 지원합니다: 설치할 때 AMD 공식 ROCm판을 받습니다(약 2GB, 디스크 약 5GB).",
+        "en": "Runs the official PyTorch implementation. Needs an NVIDIA GPU (8 GB VRAM or more recommended, driver 580 or later). The first setup downloads about 2.2 GB and uses about 3.6 GB of disk; updates with the same packages download nothing more. AMD Radeon GPUs (RX 6000 and later, including Ryzen AI) are supported experimentally: setup gets AMD's official ROCm build (about 2 GB, about 5 GB of disk)."
       },
       "license": "Apache-2.0",
-      "version": "0.7.7",
+      "version": "0.8.2",
       "protocol": 1,
       "min_app": "1.1.0",
-      "url": "https://github.com/NexCreDesign/AIEffectVideo_release/releases/download/evgen-py-0.7.7/evgen-py-0.7.7.zip",
-      "sha256": "f90c1b293636fa973956d8dcc85f53d9496eac41b7d95598777efe4af5b1f116",
-      "size": 18576416,
+      "url": "https://github.com/NexCreDesign/AIEffectVideo_release/releases/download/evgen-py-0.8.2/evgen-py-0.8.2.zip",
+      "sha256": "436f2d31587a0aed1316b3f4551a9f104bed82c71b6417a222d69cc19f199abd",
+      "size": 18601304,
       "setup_mb": 2300
     }
   ]
